@@ -119,7 +119,7 @@ uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
 
 # Further filter within a dataset
 uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
-  -T dataset=latest_test_set -T task_filter="incident_5*"
+  -T dataset=latest_test_set -T task_filter="incident_5_*"
 
 # Use a different agent
 uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
@@ -167,7 +167,7 @@ uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
 
 # Dataset + task filter for a specific incident
 uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
-  -T dataset=latest_test_set -T task_filter="incident_5*"
+  -T dataset=latest_test_set -T task_filter="incident_5_*"
 
 # Quick test (limit samples)
 uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 --limit 10
@@ -195,7 +195,7 @@ uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
 
 # Insane mode with task filtering
 uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
-  -T mode=insane -T task_filter="incident_5*"
+  -T mode=insane -T task_filter="incident_5_*"
 
 # Insane mode with specific dataset
 uv run inspect eval domains/excytin --model openai/azure/gpt-4.1 \
